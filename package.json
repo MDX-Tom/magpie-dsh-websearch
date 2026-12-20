@@ -33,6 +33,10 @@
   },
   "magpie": {
     "name": "DSH WebSearch Citations",
+    "summary": {
+      "en": "Prevents DeepSeek Harness web searches from being skipped, recovers linked answers, and restores Anthropic citation snippets through Magpie.",
+      "zh": "防止 DeepSeek Harness 的联网搜索被模型跳过，恢复带摘要的引用卡片，并在只拿到真实链接时兜底。"
+    },
     "middleware": "./magpie-websearch-citations.middleware.js",
     "icon": "./icon.svg",
     "options": {
