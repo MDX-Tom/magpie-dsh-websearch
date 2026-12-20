@@ -1,7 +1,7 @@
 {
   "name": "magpie-dsh-websearch",
-  "version": "1.0.0",
-  "description": "Magpie gateway middleware to restore citations and snippets for DeepSeek Harness (DSH) web search via Anthropic Messages API",
+  "version": "1.1.0",
+  "description": "Magpie gateway middleware that prevents skipped searches, recovers linked answers, and restores citations for DeepSeek Harness (DSH) web search",
   "type": "module",
   "main": "./magpie-websearch-citations.middleware.js",
   "author": "MDX-Tom",
@@ -22,6 +22,8 @@
     "deepseek-harness",
     "dsh",
     "web-search",
+    "search-guard",
+    "tool-choice",
     "citations",
     "gateway-middleware"
   ],
@@ -37,7 +39,11 @@
       "enabled": true,
       "maxCitedText": 4000,
       "maxDigest": 120,
-      "maxCitations": 12
+      "maxCitations": 12,
+      "forceSearchTool": true,
+      "injectSearchInstruction": true,
+      "salvageLinkedAnswer": true,
+      "maxSalvagedLinks": 10
     }
   }
 }
